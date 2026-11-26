@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\Pertemuan14_FarhanR\bin\Debug\Pertemuan14_FarhanR.exe.config
+C:\Users\HP\source\repos\Pertemuan14_FarhanR\bin\Debug\Pertemuan14_FarhanR.exe
+C:\Users\HP\source\repos\Pertemuan14_FarhanR\bin\Debug\Pertemuan14_FarhanR.pdb
+C:\Users\HP\source\repos\Pertemuan14_FarhanR\obj\Debug\Pertemuan14_FarhanR.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Pertemuan14_FarhanR\obj\Debug\Pertemuan14_FarhanR.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Pertemuan14_FarhanR\obj\Debug\Pertemuan14_FarhanR.exe
+C:\Users\HP\source\repos\Pertemuan14_FarhanR\obj\Debug\Pertemuan14_FarhanR.pdb
+D:\Struktur Data & Algoritma\Pertemuan14_FarhanR\bin\Debug\Pertemuan14_FarhanR.exe.config
+D:\Struktur Data & Algoritma\Pertemuan14_FarhanR\bin\Debug\Pertemuan14_FarhanR.exe
+D:\Struktur Data & Algoritma\Pertemuan14_FarhanR\bin\Debug\Pertemuan14_FarhanR.pdb
+D:\Struktur Data & Algoritma\Pertemuan14_FarhanR\obj\Debug\Pertemuan14_FarhanR.csproj.AssemblyReference.cache
+D:\Struktur Data & Algoritma\Pertemuan14_FarhanR\obj\Debug\Pertemuan14_FarhanR.csproj.CoreCompileInputs.cache
+D:\Struktur Data & Algoritma\Pertemuan14_FarhanR\obj\Debug\Pertemuan14_FarhanR.exe
+D:\Struktur Data & Algoritma\Pertemuan14_FarhanR\obj\Debug\Pertemuan14_FarhanR.pdb

@@ -1,0 +1,7 @@
+D:\Struktur Data & Algoritma\Latihan11_farhanR\bin\Debug\Latihan11_farhanR.exe.config
+D:\Struktur Data & Algoritma\Latihan11_farhanR\bin\Debug\Latihan11_farhanR.exe
+D:\Struktur Data & Algoritma\Latihan11_farhanR\bin\Debug\Latihan11_farhanR.pdb
+D:\Struktur Data & Algoritma\Latihan11_farhanR\obj\Debug\Latihan11_farhanR.csproj.AssemblyReference.cache
+D:\Struktur Data & Algoritma\Latihan11_farhanR\obj\Debug\Latihan11_farhanR.csproj.CoreCompileInputs.cache
+D:\Struktur Data & Algoritma\Latihan11_farhanR\obj\Debug\Latihan11_farhanR.exe
+D:\Struktur Data & Algoritma\Latihan11_farhanR\obj\Debug\Latihan11_farhanR.pdb

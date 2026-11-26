@@ -1,0 +1,8 @@
+﻿Build started at 10.47...
+1>------ Build started: Project: Pertemuan14_FarhanR, Configuration: Debug Any CPU ------
+1>C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets(4857,5): warning MSB3026: Could not copy "obj\Debug\Pertemuan14_FarhanR.exe" to "bin\Debug\Pertemuan14_FarhanR.exe". Beginning retry 1 in 1000ms. The process cannot access the file 'bin\Debug\Pertemuan14_FarhanR.exe' because it is being used by another process. The file is locked by: "Pertemuan14_FarhanR (24712)"
+1>C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets(4857,5): warning MSB3026: Could not copy "obj\Debug\Pertemuan14_FarhanR.exe" to "bin\Debug\Pertemuan14_FarhanR.exe". Beginning retry 2 in 1000ms. The process cannot access the file 'bin\Debug\Pertemuan14_FarhanR.exe' because it is being used by another process. The file is locked by: "Pertemuan14_FarhanR (24712)"
+1>C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets(4857,5): warning MSB3026: Could not copy "obj\Debug\Pertemuan14_FarhanR.exe" to "bin\Debug\Pertemuan14_FarhanR.exe". Beginning retry 3 in 1000ms. The process cannot access the file 'bin\Debug\Pertemuan14_FarhanR.exe' because it is being used by another process. 
+1>  Pertemuan14_FarhanR -> C:\Users\HP\source\repos\Pertemuan14_FarhanR\bin\Debug\Pertemuan14_FarhanR.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 10.47 and took 03,864 seconds ==========

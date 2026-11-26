@@ -1,0 +1,7 @@
+D:\Struktur Data & Algoritma\Pertemuan10_FarhanR\bin\Debug\Pertemuan10_FarhanR.exe.config
+D:\Struktur Data & Algoritma\Pertemuan10_FarhanR\bin\Debug\Pertemuan10_FarhanR.exe
+D:\Struktur Data & Algoritma\Pertemuan10_FarhanR\bin\Debug\Pertemuan10_FarhanR.pdb
+D:\Struktur Data & Algoritma\Pertemuan10_FarhanR\obj\Debug\Pertemuan10_FarhanR.csproj.AssemblyReference.cache
+D:\Struktur Data & Algoritma\Pertemuan10_FarhanR\obj\Debug\Pertemuan10_FarhanR.csproj.CoreCompileInputs.cache
+D:\Struktur Data & Algoritma\Pertemuan10_FarhanR\obj\Debug\Pertemuan10_FarhanR.exe
+D:\Struktur Data & Algoritma\Pertemuan10_FarhanR\obj\Debug\Pertemuan10_FarhanR.pdb
